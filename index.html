@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Snake — Moderne</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <h1>🐍 Snake</h1>
+      <p class="sub">Canvas • Score • Pause • UX moderne</p>
+    </header>
+
+    <section class="hud">
+      <div class="pill">Score : <span id="score">0</span></div>
+      <div class="pill">Best : <span id="best">0</span></div>
+      <div class="pill">Vitesse :
+        <select id="speed">
+          <option value="140">Normal</option>
+          <option value="110">Rapide</option>
+          <option value="85">Très rapide</option>
+        </select>
+      </div>
+    </section>
+
+    <div class="stage">
+      <canvas id="c" width="420" height="420"></canvas>
+      <div class="hint">
+        <span>⬅️⬆️⬇️➡️ pour jouer</span>
+        <span><kbd>Space</kbd> Pause</span>
+        <span><kbd>R</kbd> Restart</span>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" aria-live="polite"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
